@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="112" fill="#071B18"/>
+  <circle cx="256" cy="256" r="196" fill="url(#emeraldGlow)"/>
+  <circle cx="256" cy="256" r="142" stroke="#D4AF6A" stroke-opacity="0.35" stroke-width="4"/>
+  <!-- Minimalist architectural sanctuary lamp silhouette -->
+  <line x1="256" y1="74" x2="256" y2="148" stroke="#D4AF6A" stroke-width="10" stroke-linecap="round"/>
+  <path d="M158 242C164 176 205 148 256 148C307 148 348 176 354 242H158Z" fill="#F5F0E5"/>
+  <path d="M164 242H348L332 258H180L164 242Z" fill="#D4AF6A"/>
+  <circle cx="256" cy="264" r="24" fill="#FDE68A"/>
+  <!-- Brass pull cord + acorn finial -->
+  <line x1="256" y1="286" x2="256" y2="372" stroke="#D4AF6A" stroke-width="7" stroke-linecap="round"/>
+  <path d="M241 372H271L264 398C262 405 250 405 248 398L241 372Z" fill="#D4AF6A"/>
+  <defs>
+    <radialGradient id="emeraldGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(256 248) rotate(90) scale(196)">
+      <stop offset="0" stop-color="#064E3B" stop-opacity="0.95"/>
+      <stop offset="0.65" stop-color="#064E3B" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#071B18" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+</svg>
